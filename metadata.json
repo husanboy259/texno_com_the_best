@@ -1,0 +1,5 @@
+{
+  "name": "texno com",
+  "description": "An online store where users can view and purchase products, with an Admin Panel to manage products and admin credentials.",
+  "requestFramePermissions": []
+}
